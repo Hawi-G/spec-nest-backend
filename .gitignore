@@ -17,10 +17,10 @@ pnpm-debug.log*
 .env.development
 .env.production
 
-# prisma generated files (optional but safe)
+# prisma generated files 
 prisma/dev.db
 prisma/dev.db-journal
-
+dev.db
 # OS files
 .DS_Store
 Thumbs.db
